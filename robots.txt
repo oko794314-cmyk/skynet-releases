@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oko794314-cmyk.github.io/skynet-releases/sitemap.xml

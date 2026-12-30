@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SkyNet: AI-асистент на ПК і телефон, помічник для комп’ютера</title>
+<link rel="canonical" href="https://oko794314-cmyk.github.io/skynet-releases/">
+<link rel="alternate" hreflang="uk" href="https://oko794314-cmyk.github.io/skynet-releases/">
+<link rel="alternate" hreflang="en" href="https://oko794314-cmyk.github.io/skynet-releases/en/">
+<link rel="alternate" hreflang="x-default" href="https://oko794314-cmyk.github.io/skynet-releases/en/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SkyNet","alternateName":["SkyNet асистент на ПК","SkyNet PC assistant"],"applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 11, Android 10+","offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"},"author":{"@type":"Organization","name":"DevOops"},"url":"https://oko794314-cmyk.github.io/skynet-releases/"}</script>
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<meta name="author" content="DevOops">
+<meta name="theme-color" content="#14110f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SkyNet: помічник, який сам працює за комп’ютером">
+<meta property="og:description" content="Зараз безкоштовно. Windows і Android, українською.">
+<meta property="og:image" content="https://oko794314-cmyk.github.io/skynet-releases/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="SkyNet: AI-асистент на ПК. Помічник, який сам працює за комп’ютером: відкриває програми, знаходить файли, прибирає стіл. Windows 11 і Android.">
+<link rel="preload" href="app/core/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-scene="hory">
+<header class="top">
+  <a class="logo" href="#start"><img src="app/mascot.webp" width="36" height="36" alt="">SkyNet</a>
+  <nav aria-label="Розділи"><a href="#video">Відео</a><a href="#features">Що вміє</a><a href="#trust">Безпека</a><a href="#phone">Телефон</a><a href="#get">Завантажити</a></nav>
+  <a class="lang" href="en/" hreflang="en" lang="en">EN</a>
+  <a class="btn main" href="#get">Завантажити</a>
+</header>
+
+<main>
+<section class="hero" id="start">
+  <div class="sky" id="sky" aria-hidden="true"></div>
+  <div class="say">
+    <h1>Помічник, який сам працює за твоїм комп’ютером</h1>
+    <p>AI-асистент на ПК і телефоні. Скажи або напиши, що треба: SkyNet відкриє програми, знайде файл, прибере стіл і перепитає перед важливим.</p>
+    <div class="count" data-countdown hidden><b>До релізу</b><div><span><i data-d>0</i><small>днів</small></span><span><i data-h>00</i><small>годин</small></span><span><i data-m>00</i><small>хвилин</small></span><span><i data-s>00</i><small>секунд</small></span></div><p>Завантаження відкриється 1 січня 2027 о 00:00 за Києвом</p></div>
+    <div class="row"><a class="btn main big" data-download></a><a class="btn big wide-only" href="#demo" data-open="home">Спробувати в браузері</a><a class="btn big small-only" href="#video">Подивитися відео</a></div>
+    <div class="scenes"><b>Обери фон</b><div class="scroll" id="scenes" role="group" aria-label="Фон"></div></div>
+    <small>Зараз вільний доступ, платити не треба. Windows 11 і Android, українською.</small>
+  </div>
+  <div class="window">
+    <button type="button" class="pet" id="pet" aria-label="Погладити маскота"><img src="img/mascot.webp" width="560" height="560" alt="Маскот SkyNet: маленький чаклун у капюшоні з місяцем на посоху"></button>
+    <img id="shot" class="wide-only" src="img/home-hory.webp" width="2040" height="1275" alt="Головна SkyNet: годинник, план дня, погода, музика й рядок для завдань">
+    <img class="handset small-only" src="img/phone-home.webp" width="720" height="1465" alt="SkyNet на телефоні: найближча справа, маскот і рядок для завдань">
+  </div>
+</section>
+
+<section class="video wrap" id="video">
+  <div class="head"><h2>Подивись, як він це робить</h2><p>Коротко і без зайвих слів.</p></div>
+  <div class="screen" id="screen"></div>
+</section>
+
+<section class="ask wrap">
+  <div><h2>Одна фраза, і він береться до справи</h2>
+  <div class="phrases" id="phrases" role="group" aria-label="Приклади завдань">
+    <button type="button" aria-pressed="true">Перекажи лекцію з PDF</button>
+    <button type="button" aria-pressed="false">Прибери робочий стіл</button>
+    <button type="button" aria-pressed="false">Я вдома</button>
+    <button type="button" aria-pressed="false">Напиши Олегу, що запізнюсь</button>
+  </div></div>
+  <ol id="steps" aria-live="polite">
+    <li><b>Знаходжу файл</b><span>лекція.pdf у Завантаженнях</span></li>
+    <li><b>Читаю</b><span>усі сторінки, від початку до кінця</span></li>
+    <li><b>Готово</b><span>короткий переказ уже в чаті</span></li>
+  </ol>
+</section>
+
+<div id="features" class="posters">
+  <section class="poster left" data-bg="siayvo">
+    <div class="txt"><h2>Покрути коліщатко, і комп’ютер готовий до гри</h2><p>Звук, світло, тиша й програми змінюються разом. Робота, гра, чил, ніч або свій режим.</p><a class="btn main" href="#demo" data-open="modes">Покрутити</a></div>
+    <img loading="lazy" src="img/modes.webp" width="1626" height="1275" alt="Режими: велике коліщатко, вибрано «Гра»">
+  </section>
+  <section class="poster right" data-bg="dyuny">
+    <div class="txt"><h2>Твій день виглядає як гори</h2><p>Вершини показують, коли буде важко. SkyNet розповість план уголос, поки ти п’єш чай.</p><a class="btn main" href="#demo" data-open="morning">Подивитися ранок</a></div>
+    <img loading="lazy" src="img/morning.webp" width="1626" height="1275" alt="Ранок: справи дня на гірському хребті">
+  </section>
+  <div class="trio">
+    <a class="tile" href="#demo" data-open="flows"><h3>Сценарії</h3><p>Кажеш «сідаю вчитися», і все вмикається саме.</p><img loading="lazy" src="img/flows.webp" width="1626" height="1275" alt="Список сценаріїв"></a>
+    <a class="tile" href="#demo" data-open="tidy"><h3>Чистий стіл</h3><p>Один змах, і файли в теках. Можна повернути назад.</p><img loading="lazy" src="img/tidy.webp" width="1626" height="1275" alt="Файли розкладаються по теках"></a>
+    <a class="tile" href="#demo" data-open="week"><h3>Твій тиждень</h3><p>Три картки про те, як він минув.</p><img loading="lazy" src="img/week.webp" width="1626" height="1275" alt="Картки з підсумком тижня"></a>
+  </div>
+  <section class="poster left" data-bg="nich">
+    <div class="txt"><h2>Пам’ятає тебе, а ти бачиш, що саме</h2><p>Кожна зірка це один факт. Натисни, щоб виправити або забути.</p><a class="btn main" href="#demo" data-open="memory">Відкрити пам’ять</a></div>
+    <img loading="lazy" src="img/memory.webp" width="1626" height="1275" alt="Пам’ять: сузір’я фактів про людину">
+  </section>
+  <section class="poster right" data-bg="misto">
+    <div class="txt"><h2>Музика, яку хочеться крутити рукою</h2><p>Платівка перемотує трек. Поруч керування звуком і твої часті пісні.</p><a class="btn main" href="#demo" data-open="music">Поставити платівку</a></div>
+    <img loading="lazy" src="img/music.webp" width="1626" height="1275" alt="Музика: платівка на тлі нічного міста">
+  </section>
+  <div class="trio two">
+    <a class="tile" href="#demo" data-open="plugins"><h3>80 плагінів</h3><p>Discord, пошта, Telegram, OBS, ігри. Ставиш, і він уміє більше.</p><img loading="lazy" src="img/plugins.webp" width="1626" height="1275" alt="Список плагінів"></a>
+    <a class="tile" href="#demo" data-open="capsule"><h3>Капсула часу</h3><p>Він сам закопує твої моменти, а ти колись їх знаходиш.</p><img loading="lazy" src="img/capsule.webp" width="1626" height="1275" alt="Капсули часу, закопані на різну глибину"></a>
+  </div>
+  <p class="fine">На знімках приклади даних.<span class="wide-only"> Натисни будь-який екран, і він відкриється наживо.</span></p>
+</div>
+
+<section class="poster phones" id="phone" data-bg="snih">
+  <div class="txt"><h2>Телефон і комп’ютер працюють разом</h2>
+    <ul>
+      <li><b>Пиши комп’ютеру з дороги</b>Він виконає і пришле знімок екрана. Дозвіл вмикаєш один раз на самому комп’ютері.</li>
+      <li><b>Впускай у свій акаунт пальцем</b>Обери число й потягни. Чужий не зайде.</li>
+      <li><b>План і нотатки однакові всюди</b>Записав на телефоні, відкрив на комп’ютері.</li>
+    </ul><a class="btn main" href="#get" data-os="phone">Поставити на телефон</a></div>
+  <div class="pair"><img loading="lazy" src="img/phone-home.webp" width="720" height="1465" alt="SkyNet на телефоні: найближча справа, гірлянда, маскот і рядок для завдань"><img loading="lazy" src="img/phone-login.webp" width="720" height="1465" alt="Запит на вхід: обери число й потягни, щоб впустити"></div>
+</section>
+
+<section class="trust wrap" id="trust">
+  <div>
+    <h2>Останнє слово завжди за тобою</h2>
+    <p>Для кожної дії вирішуєш сам: заборонити, питати чи довірити.</p>
+    <ul>
+      <li><b>Зупинити будь-коли</b>Ctrl + Alt + S спиняє його одразу.</li>
+      <li><b>Теки обираєш ти</b>Відкрий йому лише потрібні або закрий окремі.</li>
+      <li><b>Skynet Defense</b>Новий вхід підтверджуєш кодом або на своєму пристрої. До трьох пристроїв на акаунт.</li>
+      <li><b>Дані під замком</b>Розмови, нотатки й профіль у базі зашифровані.</li>
+    </ul>
+  </div>
+  <div class="panel">
+    <h3>Спробуй сам</h3>
+    <div id="rules"></div>
+    <div class="reply"><img src="img/mascot.webp" width="72" height="72" alt=""><p id="reply" aria-live="polite"></p></div>
+  </div>
+</section>
+
+<section class="swipe small-only" aria-label="Екрани на телефоні">
+  <div class="wrap head"><h2>Погортай SkyNet на телефоні</h2></div>
+  <div class="strip">
+    <figure><img loading="lazy" src="img/phone-chat.webp" width="720" height="1465" alt="Чат на телефоні"><figcaption>Пишеш, а він робить</figcaption></figure>
+    <figure><img loading="lazy" src="img/phone-plan.webp" width="720" height="1465" alt="План дня на телефоні"><figcaption>День перед очима</figcaption></figure>
+    <figure><img loading="lazy" src="img/phone-notes.webp" width="720" height="1465" alt="Нотатки на телефоні"><figcaption>Нотатки з комп’ютера</figcaption></figure>
+    <figure><img loading="lazy" src="img/phone-login.webp" width="720" height="1465" alt="Запит на вхід"><figcaption>Чужого не впустить</figcaption></figure>
+  </div>
+</section>
+
+<section class="demo wide-only" id="demo">
+  <div class="wrap head"><h2>Натисни й спробуй просто тут</h2><p>Це справжній інтерфейс SkyNet із прикладами. Керування комп’ютером і відповіді працюють у самому додатку.</p></div>
+  <div class="stage" id="stage"><img loading="lazy" src="img/home-hory.webp" width="2040" height="1275" alt=""><button type="button" class="btn main big" id="run">Увімкнути SkyNet</button></div>
+</section>
+
+<section class="get wrap" id="get">
+  <div class="free"><i class="strap"></i><div class="face" style="background-image:url(app/scenes/siayvo.svg)"><h3>Вільний доступ</h3><p>Усі можливості відкриті</p><b class="usd">0 грн</b></div><img src="img/mascot.webp" width="300" height="300" alt="" loading="lazy"></div>
+  <div class="how">
+    <h2>Забирай SkyNet, зараз він безкоштовний</h2>
+    <p>Картка не потрібна. Платні тарифи з’являться пізніше, і без твоєї згоди нічого не спишеться.</p>
+    <div class="seg" role="group" aria-label="Куди ставимо" id="os"><button type="button" data-os="pc" aria-pressed="true">Комп’ютер</button><button type="button" data-os="phone" aria-pressed="false">Телефон</button></div>
+    <ol id="install"></ol>
+    <div class="count" data-countdown hidden><b>До релізу</b><div><span><i data-d>0</i><small>днів</small></span><span><i data-h>00</i><small>годин</small></span><span><i data-m>00</i><small>хвилин</small></span><span><i data-s>00</i><small>секунд</small></span></div><p>Завантаження відкриється 1 січня 2027 о 00:00 за Києвом</p></div>
+    <div class="row"><a class="btn big" data-get="pc"></a><a class="btn big" data-get="phone"></a></div>
+    <small id="file"></small>
+    <div class="qr wide-only" id="qr" hidden><img src="img/qr.svg" width="120" height="120" alt="QR-код для завантаження на телефон"><p><b>Ставиш на телефон?</b>Наведи камеру на код, і завантаження почнеться.</p></div>
+  </div>
+</section>
+
+<section class="team wrap" id="team">
+  <img src="img/mascot.webp" width="140" height="140" alt="" loading="lazy">
+  <div><h2>Робить команда DevOops</h2><p>Ми розробники SkyNet. Придумуємо, пишемо й доводимо до ладу помічника, яким хочеться користуватися щодня.</p></div>
+</section>
+
+<section class="faq wrap">
+  <h2>Коротко про головне</h2>
+  <div>
+    <details open><summary>Що потрібно для роботи?</summary><p>Комп’ютер з Windows 11 або телефон з Android 10 і новішим, та інтернет.</p></details>
+    <details><summary>Навіщо ключ моделі?</summary><p>Ключ підключає SkyNet до штучного інтелекту, який відповідає й планує кроки. Google дає безкоштовний на <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com</a>. Встав його раз у Налаштуваннях → Моделі. Музика, нотатки, режими й сценарії без ШІ працюють і без ключа.</p></details>
+    <details><summary>Чи можна без хмари?</summary><p>Так, SkyNet уміє працювати з моделлю на твоєму комп’ютері. Для цього потрібне потужніше залізо, і відповіді будуть повільніші.</p></details>
+    <details><summary>Він може щось купити чи надіслати без мене?</summary><p>Ні. Оплата, надсилання й видалення завжди чекають твого дозволу.</p></details>
+    <details><summary>Можна змінити вигляд?</summary><p>Так: вісім фонів або своє фото, колір кнопок, віджети, порядок меню, розмір тексту й рух.</p></details>
+    <details><summary>Чи буде він платним?</summary><p>Згодом з’являться тарифи. Поки їх немає, усе відкрито, а перехід на тариф ти підтверджуєш сам.</p></details>
+  </div>
+</section>
+</main>
+
+<footer data-bg="hory"><img src="img/mascot.webp" width="200" height="200" alt="" loading="lazy"><p>SkyNet. Розробники: команда DevOops, 2026</p><nav aria-label="Унизу"><a href="#features">Що вміє</a><a href="#trust">Безпека</a><a href="#phone">Телефон</a><a href="#get">Завантажити</a><a href="#start">Нагору</a></nav></footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
