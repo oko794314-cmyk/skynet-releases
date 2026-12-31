@@ -21,6 +21,7 @@
 <meta name="description" content="SkyNet is an AI PC assistant that works on your computer for you: opens apps, finds files, tidies the desktop. Windows 11 and Android.">
 <link rel="preload" href="../app/core/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../style.css">
+<script>if (/Android|iPhone|iPod|Mobile/i.test(navigator.userAgent) || matchMedia("(max-width:640px)").matches) { document.documentElement.classList.add("ph"); document.documentElement.dataset.tab = "home"; }</script>
 </head>
 <body data-scene="hory">
 <header class="top">
@@ -56,6 +57,16 @@
 <section class="news wrap" id="news">
   <div class="head"><h2>News</h2></div>
   <div class="cards"><article><small><b>Release</b><time datetime="2026-12-30">30 December 2026</time></small><h3>Skynet 1.0</h3><p>The first version for computer and phone. One account on both devices.</p></article><article><small><b>New</b><time datetime="2026-12-30">30 December 2026</time></small><h3>“Show me once” moves the mouse</h3><p>Show an action once. Skynet moves the mouse, clicks and keeps the pauses.</p></article><article><small><b>New</b><time datetime="2026-12-30">30 December 2026</time></small><h3>Colours follow the background</h3><p>Panels, buttons and the island are now in the tone of the chosen background.</p></article></div>
+</section>
+
+<section class="feat ph-only wrap" id="can">
+  <h2>What SkyNet can do</h2>
+  <article><h3>Say what to do</h3><p>Opens an app, finds a file, sets a reminder.</p></article>
+  <article><h3>Modes in one move</h3><p>Game, work, chill or night: sound and light change by themselves.</p></article>
+  <article><h3>Clean desk</h3><p>One sweep and the files are in folders. You can undo it.</p></article>
+  <article><h3>Plan and notes</h3><p>The same on your computer and phone.</p></article>
+  <article><h3>Your computer from your phone</h3><p>Write to it from anywhere and it does the job.</p></article>
+  <article><h3>Nothing without your “yes”</h3><p>Paying, sending and deleting wait for your permission.</p></article>
 </section>
 
 <section class="ask wrap">
@@ -178,6 +189,7 @@
 </main>
 
 <footer data-bg="hory"><img src="../img/mascot.webp" width="200" height="200" alt="" loading="lazy"><p>SkyNet. Built by team DevOops, 2026</p><nav aria-label="Bottom links"><a href="#features">Features</a><a href="#trust">Safety</a><a href="#phone">Phone</a><a href="#get">Download</a><a href="#start">To top</a></nav></footer>
+<nav class="tabs ph-only" aria-label="Phone menu"><button type="button" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10H3z"/></svg>Home</button><button type="button" data-tab="can"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6-5.3-3-5.3 3 1.1-6L3.4 9.4l6-.8z"/></svg>Features</button><button type="button" data-tab="video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4l15 8-15 8z"/></svg>Video</button><button type="button" data-tab="get"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5l5 5 5-5M4 21h16"/></svg>Download</button></nav>
 <script type="module" src="../main.js"></script>
 </body>
 </html>
