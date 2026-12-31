@@ -1,0 +1,12 @@
+{
+ "version": "1.0.1",
+ "notes": "Тестове оновлення: перевірка, що воно прилітає прямо в програму.",
+ "exe": {
+  "urls": [
+   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.1/Skynet-Setup.exe.0",
+   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.1/Skynet-Setup.exe.1"
+  ],
+  "size": 148863609,
+  "sha256": "280d985a8648190b65472838cd3cfd73e228d23838bbb05da546bf6c93f41448"
+ }
+}
