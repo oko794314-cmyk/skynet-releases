@@ -1,19 +1,19 @@
 {
- "version": "1.0.8",
- "notes": "- Телефон: новий гучний звук будильника й окремий звук сповіщень\n- Телефон: при запуску пропонує увійти або створити акаунт\n- При запуску пропонує увійти або створити акаунт\n- Будильник на комп'ютері\n- Чує тихий голос і шепіт\n- «Покажи раз» запам'ятовує набраний текст і клавіші\n- Запитання про екран у новому вигляді, швидке меню в кольорах теми\n- Полагоджено стос нотаток і напис Skynet в інсталяторі",
+ "version": "1.0.9",
+ "notes": "- Телефон прокидається від фрази «Скайнет, прокидайся» або твоєї власної. Вмикається в налаштуваннях",
  "exe": {
   "urls": [
-   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.8/Skynet-Setup.exe.0",
-   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.8/Skynet-Setup.exe.1"
+   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.9/Skynet-Setup.exe.0",
+   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.9/Skynet-Setup.exe.1"
   ],
-  "size": 149667157,
-  "sha256": "3f38466a054d2583e2b21d44cff5045cd32a5251ac02dc4199c27664e5ca63d2"
+  "size": 149668745,
+  "sha256": "e1153822eb3436b7b4260b06ae12533d6422a0d0ce8c176be80acf3389946b21"
  },
  "apk": {
   "urls": [
-   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.8/Skynet.apk"
+   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.9/Skynet.apk"
   ],
-  "size": 10510400,
-  "sha256": "550fea9f653045da3d3476290da8714ea2fa07036e517ad7cf0820ec7fa2711a"
+  "size": 20382041,
+  "sha256": "e9eab3638ee59edbcb6d68c1e7942739b0ecc4d3beb8b9b4c97b2418fa2a0913"
  }
 }
