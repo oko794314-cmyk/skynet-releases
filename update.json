@@ -1,19 +1,12 @@
 {
- "version": "1.0.4",
- "notes": "- Нове поле чату з голосовою розмовою\n- Шість нових наборів звуків натискання\n- Перемикач «Ранні оновлення» на телефоні\n- ПК: свій програвач музики з плейлистами, острівець в іграх, «Скайнет, прокидайся»\n- ПК: міцніші снігові кулі, виправлено вхід по QR",
+ "version": "1.0.5",
+ "notes": "Нічого не трясеться, коли міняються цифри. Менше гальмує. На питання відповідає словами, а не відкриває YouTube. Виправлено голос: не обриває себе, фразу пробудження можна записати голосом.",
  "exe": {
   "urls": [
-   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.4/Skynet-Setup.exe.0",
-   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.4/Skynet-Setup.exe.1"
+   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.5/Skynet-Setup.exe.0",
+   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.5/Skynet-Setup.exe.1"
   ],
-  "size": 149039877,
-  "sha256": "4ee1656d8c5b197819fe6c1b0a00193b3969e01be70902845d3ce2019fcac746"
- },
- "apk": {
-  "urls": [
-   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.4/Skynet.apk"
-  ],
-  "size": 9329113,
-  "sha256": "426ee048a766aa4f1cf7cb87abe1a88836ec6f2117aec028014b98c942d4846b"
+  "size": 149061213,
+  "sha256": "348c25d53f342b5afc38deb2fc55882ef99987ca61c71151329d2ef82da0c5c7"
  }
 }
