@@ -1,19 +1,12 @@
 {
- "version": "1.0.5",
- "notes": "- Цифри однакової ширини, нічого не смикається\n- Телефон: налаштування відкриваються легше\n- ПК: менше гальмує, на питання відповідає словами, а не відкриває YouTube\n- ПК: голос не обриває себе, фразу пробудження можна записати голосом",
+ "version": "1.0.6",
+ "notes": "- ПК: прості команди спрацьовують за секунди\n- ПК: якщо модель мовчить, Skynet питає її ще раз\n- ПК: нову версію помічає швидше\n- Телефон: кружечок завантаження не блимає",
  "exe": {
   "urls": [
-   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.5/Skynet-Setup.exe.0",
-   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.5/Skynet-Setup.exe.1"
+   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.6/Skynet-Setup.exe.0",
+   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.6/Skynet-Setup.exe.1"
   ],
-  "size": 149061213,
-  "sha256": "348c25d53f342b5afc38deb2fc55882ef99987ca61c71151329d2ef82da0c5c7"
- },
- "apk": {
-  "urls": [
-   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.5/Skynet.apk"
-  ],
-  "size": 9330493,
-  "sha256": "63af997544d054a70464a13a62ae606f119d73fa3032b636a4d046424a03b720"
+  "size": 149067273,
+  "sha256": "7b58c8410658bb2c1d71874e981cf785e4eb2a1c9b84d67ff347bcda5d02b688"
  }
 }
