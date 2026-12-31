@@ -1,19 +1,19 @@
 {
- "version": "1.0.6",
- "notes": "- ПК: прості команди спрацьовують за секунди\n- ПК: якщо модель мовчить, Skynet питає її ще раз\n- ПК: нову версію помічає швидше\n- Телефон: кружечок завантаження не блимає",
+ "version": "1.0.7",
+ "notes": "- Телефон: поле вводу більше не ховається за клавіатурою\n- Телефон: синхронізація швидша, про нову версію сповіщає сам\n- ПК: прості команди (вікна, звук, музика, програми) виконуються одразу\n- ПК: плеєр не крутить один трек і слухається смаків\n- ПК: фразу активації чує швидше, про нову версію каже сам, синхронізація швидша",
  "exe": {
   "urls": [
-   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.6/Skynet-Setup.exe.0",
-   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.6/Skynet-Setup.exe.1"
+   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.7/Skynet-Setup.exe.0",
+   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.7/Skynet-Setup.exe.1"
   ],
-  "size": 149067273,
-  "sha256": "7b58c8410658bb2c1d71874e981cf785e4eb2a1c9b84d67ff347bcda5d02b688"
+  "size": 149087413,
+  "sha256": "bf2f644fa7a6bb381668f9d6c3662f55e59cae0aa1fe9217756e5c09c467bc46"
  },
  "apk": {
   "urls": [
-   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.6/Skynet.apk"
+   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.7/Skynet.apk"
   ],
-  "size": 9330941,
-  "sha256": "940ad7cb8f1ee7dd0bd93b8a5a67dac2a62b0a5d64619e19ee5602b1ffc09399"
+  "size": 9334013,
+  "sha256": "1b0baf8cf05f1b7d125300339dd42865231909f8066336886bd46a3fe094fb90"
  }
 }
