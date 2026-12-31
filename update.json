@@ -8,5 +8,12 @@
   ],
   "size": 149067273,
   "sha256": "7b58c8410658bb2c1d71874e981cf785e4eb2a1c9b84d67ff347bcda5d02b688"
+ },
+ "apk": {
+  "urls": [
+   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.6/Skynet.apk"
+  ],
+  "size": 9330941,
+  "sha256": "940ad7cb8f1ee7dd0bd93b8a5a67dac2a62b0a5d64619e19ee5602b1ffc09399"
  }
 }
