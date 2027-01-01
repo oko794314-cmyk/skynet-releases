@@ -1,19 +1,12 @@
 {
- "version": "1.0.9",
- "notes": "- Телефон прокидається від фрази «Скайнет, прокидайся» або твоєї власної. Вмикається в налаштуваннях",
+ "version": "1.0.10",
+ "notes": "- Запис фрази пробудження більше не чекає модель і не обриває ядро, досить одного слова",
  "exe": {
   "urls": [
-   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.9/Skynet-Setup.exe.0",
-   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.9/Skynet-Setup.exe.1"
+   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.10/Skynet-Setup.exe.0",
+   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.10/Skynet-Setup.exe.1"
   ],
-  "size": 149668745,
-  "sha256": "e1153822eb3436b7b4260b06ae12533d6422a0d0ce8c176be80acf3389946b21"
- },
- "apk": {
-  "urls": [
-   "https://oko794314-cmyk.github.io/skynet-releases/u/1.0.9/Skynet.apk"
-  ],
-  "size": 20382041,
-  "sha256": "e9eab3638ee59edbcb6d68c1e7942739b0ecc4d3beb8b9b4c97b2418fa2a0913"
+  "size": 149672702,
+  "sha256": "2143f9ce42ceca5082f451a9d37e4409e40c8d6e80341ac5898055cd0128c64a"
  }
 }
